@@ -1,0 +1,7 @@
+# No third-party runtime dependencies.
+# Linux Launcher uses only the Python standard library:
+#   tkinter  - GUI (bundled with the python.org Windows installer)
+#   urllib   - HTTPS download of the distro image
+#   subprocess - calls wsl.exe
+#
+# Python 3.10+ required. Nothing to pip install to run the app.

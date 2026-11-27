@@ -1,0 +1,8 @@
+# Requirements
+# The app itself needs nothing outside the Python standard library (tkinter + urllib).
+# These are only for producing release builds / demo assets.
+-r requirements.txt
+
+pyinstaller>=6.3 ; sys_platform == "win32"
+pillow>=10.0
+pytest>=8.0

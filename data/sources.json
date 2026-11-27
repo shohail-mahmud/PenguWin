@@ -1,0 +1,22 @@
+{
+  "_comment": [
+    "These URLs point at Debian's OWN servers. We never bundle or mirror the",
+    "distribution: the user's machine downloads it directly from the Debian",
+    "Project, which keeps redistribution obligations out of your app.",
+    "Verify/replace these before each release; see NOTICES.md."
+  ],
+  "upstream": "Debian GNU/Linux (The Debian Project, https://www.debian.org)",
+  "source_code_url": "https://www.debian.org/",
+  "license_url": "https://www.debian.org/legal/licenses/",
+  "sources": [
+    {
+      "id": "debian-official-wsl-x64",
+      "label": "Debian official WSL root filesystem (amd64; tested Debian 13)",
+      "url": "https://salsa.debian.org/debian/WSL/-/raw/master/x64/install.tar.gz",
+      "compression": "gz",
+      "approx_size_bytes": 89341941,
+      "sha256": "57cb56f9b7fbac86c9089d3c798765c0d31eb418705e74bad88668f6e95091cd"
+    }
+  ],
+  "_sha256_note": "The upstream master URL may change; the SHA-256 pin fails closed if it does. Check and update the pin for every release."
+}

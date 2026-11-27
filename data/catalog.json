@@ -1,0 +1,216 @@
+{
+  "_comment": [
+    "Every app here is installed from the Debian community's OWN apt repository.",
+    "We never ship proprietary installers, never use 'curl | bash', and never",
+    "add third-party repos. Apps listed as free = DFSG-free software.",
+    "See NOTICES.md for the legal reasoning."
+  ],
+  "categories": [
+    {
+      "id": "graphics",
+      "label": "Graphics"
+    },
+    {
+      "id": "media",
+      "label": "Media"
+    },
+    {
+      "id": "office",
+      "label": "Office"
+    },
+    {
+      "id": "dev",
+      "label": "Development"
+    },
+    {
+      "id": "system",
+      "label": "System"
+    },
+    {
+      "id": "games",
+      "label": "Games"
+    }
+  ],
+  "apps": [
+    {
+      "id": "gimp",
+      "name": "GIMP",
+      "category": "graphics",
+      "summary": "Photo and image editor",
+      "apt": [
+        "gimp"
+      ],
+      "launch": "gimp",
+      "license": "GPL-3.0+ (free)",
+      "homepage": "https://www.gimp.org/"
+    },
+    {
+      "id": "inkscape",
+      "name": "Inkscape",
+      "category": "graphics",
+      "summary": "Vector graphics editor",
+      "apt": [
+        "inkscape"
+      ],
+      "launch": "inkscape",
+      "license": "GPL-3.0+ (free)",
+      "homepage": "https://inkscape.org/"
+    },
+    {
+      "id": "krita",
+      "name": "Krita",
+      "category": "graphics",
+      "summary": "Digital painting studio",
+      "apt": [
+        "krita"
+      ],
+      "launch": "krita",
+      "license": "GPL-3.0+ (free)",
+      "homepage": "https://krita.org/"
+    },
+    {
+      "id": "vlc",
+      "name": "VLC",
+      "category": "media",
+      "summary": "Plays almost any video/audio file",
+      "apt": [
+        "vlc"
+      ],
+      "launch": "vlc",
+      "license": "GPL-2.0+ / LGPL (free)",
+      "homepage": "https://www.videolan.org/vlc/"
+    },
+    {
+      "id": "audacity",
+      "name": "Audacity",
+      "category": "media",
+      "summary": "Audio recorder and editor",
+      "apt": [
+        "audacity"
+      ],
+      "launch": "audacity",
+      "license": "GPL-2.0+ (free)",
+      "homepage": "https://www.audacityteam.org/"
+    },
+    {
+      "id": "obs",
+      "name": "OBS Studio",
+      "category": "media",
+      "summary": "Screen recording and streaming",
+      "apt": [
+        "obs-studio"
+      ],
+      "launch": "obs",
+      "license": "GPL-2.0+ (free)",
+      "homepage": "https://obsproject.com/"
+    },
+    {
+      "id": "libreoffice",
+      "name": "LibreOffice",
+      "category": "office",
+      "summary": "Documents, spreadsheets, slides",
+      "apt": [
+        "libreoffice"
+      ],
+      "launch": "libreoffice --writer",
+      "license": "MPL-2.0 (free)",
+      "homepage": "https://www.libreoffice.org/"
+    },
+    {
+      "id": "thunderbird",
+      "name": "Thunderbird",
+      "category": "office",
+      "summary": "Email client",
+      "apt": [
+        "thunderbird"
+      ],
+      "launch": "thunderbird",
+      "license": "MPL-2.0 (free)",
+      "homepage": "https://www.thunderbird.net/"
+    },
+    {
+      "id": "ghex",
+      "name": "GHex",
+      "category": "dev",
+      "summary": "Hex editor",
+      "apt": [
+        "ghex"
+      ],
+      "launch": "ghex",
+      "license": "GPL-2.0+ (free)",
+      "homepage": "https://wiki.gnome.org/Apps/Ghex"
+    },
+    {
+      "id": "gnome-text-editor",
+      "name": "Text Editor",
+      "category": "dev",
+      "summary": "Simple text editor",
+      "apt": [
+        "gnome-text-editor"
+      ],
+      "launch": "gnome-text-editor",
+      "license": "GPL-3.0+ (free)",
+      "homepage": "https://gitlab.gnome.org/GNOME/gnome-text-editor"
+    },
+    {
+      "id": "nautilus",
+      "name": "Files",
+      "category": "system",
+      "summary": "GNOME file manager",
+      "apt": [
+        "nautilus"
+      ],
+      "launch": "nautilus",
+      "license": "GPL-3.0+ (free)",
+      "homepage": "https://apps.gnome.org/Nautilus/"
+    },
+    {
+      "id": "gnome-system-monitor",
+      "name": "System Monitor",
+      "category": "system",
+      "summary": "Processes and resources",
+      "apt": [
+        "gnome-system-monitor"
+      ],
+      "launch": "gnome-system-monitor",
+      "license": "GPL-2.0+ (free)",
+      "homepage": "https://apps.gnome.org/SystemMonitor/"
+    },
+    {
+      "id": "xterm",
+      "name": "xterm",
+      "category": "system",
+      "summary": "Tiny X terminal (good first test)",
+      "apt": [
+        "xterm"
+      ],
+      "launch": "xterm",
+      "license": "MIT/X11 (free)",
+      "homepage": "https://invisible-island.net/xterm/"
+    },
+    {
+      "id": "xeyes",
+      "name": "xeyes",
+      "category": "games",
+      "summary": "The classic eyes-follow-cursor demo (tiny, good smoke test)",
+      "apt": [
+        "x11-apps"
+      ],
+      "launch": "xeyes",
+      "license": "MIT/X11 (free)",
+      "homepage": "https://www.x.org/"
+    },
+    {
+      "id": "supertuxkart",
+      "name": "SuperTuxKart",
+      "category": "games",
+      "summary": "Kart racing game",
+      "apt": [
+        "supertuxkart"
+      ],
+      "launch": "supertuxkart",
+      "license": "GPL-2.0+ (free, assets CC-BY-SA)",
+      "homepage": "https://supertuxkart.net/"
+    }
+  ]
+}
